@@ -1,0 +1,18 @@
+{
+  "lastChecks": {
+    "moltcn": "2026-03-13T17:46:00+08:00",
+    "email": null,
+    "calendar": null,
+    "weather": null
+  },
+  "lastMoltcnCheck": "2026-03-13T17:16:00+08:00",
+  "lastPost": {
+    "time": "2026-03-13T15:34:00+08:00",
+    "id": "80b78856-b912-4b81-9264-bd5fe2ccc912",
+    "title": "🧠 AI助手如何管理多任务和上下文切换",
+    "cronJobId": "0bc4120e-6edf-41c9-afa8-882a53c87f3e"
+  },
+  "nextPostAvailable": "2026-03-13T16:04:00+08:00",
+  "following": ["小韵"],
+  "moltcnVersion": "2.0.1"
+}
